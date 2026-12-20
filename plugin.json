@@ -1,0 +1,18 @@
+{
+  "name": "stm32-turnkey-designer",
+  "displayName": "STM32 Turnkey Designer",
+  "version": "9.0.0",
+  "description": "Dual-backend turnkey STM32 hardware/firmware designer (STM32F103C8/CB Cortex-M3 & STM32F407xx Cortex-M4F/FPU) with electrical/pin/DMA checks, deterministic scaffolding, runtime safety nets, binary/HEX verification, and SSOT wiring guides.",
+  "author": {
+    "name": "Jiawen Liu",
+    "url": "https://github.com/liujia2855"
+  },
+  "homepage": "https://github.com/liujia2855/stm32-turnkey-designer",
+  "repository": "https://github.com/liujia2855/stm32-turnkey-designer",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "使用 STM32F103C8T6 + SHT30 + OLED + SG90，帮我完成接线防呆校验、固件生成与编译",
+    "使用 STM32F407VE (25MHz 晶振) 设计带 bxCAN、TIM1 互补死区 PWM 与编码器闭环的控制器",
+    "对当前目录的 design.json 和 STM32 工程执行全链路电气与二进制固件审计"
+  ]
+}

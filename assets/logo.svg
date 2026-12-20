@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" fill="none">
+  <!-- Pins: top, bottom, left, right (~10% outer safe margin) -->
+  <g stroke="#64748B" stroke-width="8" stroke-linecap="round">
+    <!-- Top pins -->
+    <line x1="88" y1="30" x2="88" y2="58"/>
+    <line x1="114" y1="30" x2="114" y2="58"/>
+    <line x1="142" y1="30" x2="142" y2="58"/>
+    <line x1="168" y1="30" x2="168" y2="58"/>
+    <!-- Bottom pins -->
+    <line x1="88" y1="198" x2="88" y2="226"/>
+    <line x1="114" y1="198" x2="114" y2="226"/>
+    <line x1="142" y1="198" x2="142" y2="226"/>
+    <line x1="168" y1="198" x2="168" y2="226"/>
+    <!-- Left pins -->
+    <line x1="30" y1="88" x2="58" y2="88"/>
+    <line x1="30" y1="114" x2="58" y2="114"/>
+    <line x1="30" y1="142" x2="58" y2="142"/>
+    <line x1="30" y1="168" x2="58" y2="168"/>
+    <!-- Right pins -->
+    <line x1="198" y1="88" x2="226" y2="88"/>
+    <line x1="198" y1="114" x2="226" y2="114"/>
+    <line x1="198" y1="142" x2="226" y2="142"/>
+    <line x1="198" y1="168" x2="226" y2="168"/>
+  </g>
+  <!-- Chip outer package -->
+  <rect x="56" y="56" width="144" height="144" rx="22" fill="#0F172A" stroke="#3B82F6" stroke-width="6"/>
+  <!-- Inner die border -->
+  <rect x="74" y="74" width="108" height="108" rx="12" fill="#1E293B" stroke="#60A5FA" stroke-width="2.5"/>
+  <!-- Pin-1 orientation dot -->
+  <circle cx="88" cy="88" r="5" fill="#F59E0B"/>
+  <!-- Checkmark / verified turnkey trace -->
+  <path d="M98 134 L118 154 L160 108" stroke="#38BDF8" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Gold accent power corner -->
+  <rect x="150" y="150" width="22" height="22" rx="5" fill="#F59E0B"/>
+</svg>
